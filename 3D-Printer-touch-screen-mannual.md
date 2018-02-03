@@ -86,14 +86,14 @@ Shutdown time, when the device is not printing, the user doesn't operate the mac
 * The so-called close, refers to the nozzle material can make sticky on the platform, will not block the nozzle, usually about purple spray from about 0.5mm ~ 0.8mm better, depending on the nozzle diameter.
 * Manual leveling Z-axis up and down movement is sometimes used to move the Z-axis when the platform grips the nozzle. Manual leveling does not produce any parameters and does not save any parameters. It only provides convenience for manually adjusting the platform.
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/154%E6%89%8B%E5%8A%A8%E8%B0%83%E5%B9%B3.bmp)
+![ManualLevel](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000ManualLevel.bmp)
 
 3.Automatic leveling, when can not be guaranteed manual leveling is the real leveling, you can use the automatic leveling, it will produce leveling parameters, these parameters will be printed according to the height of the platform to compensate, so that the uneven platform, It became flat too.
 * During leveling, the user can not intervene in the leveling process. Therefore, during the leveling process, the following interface will pop up. When the leveling is completed, leveling parameters will pop up so that the user knows the adjustment result.
 
 ![Leveling](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000AutoLeveling.bmp)
 
-调平结束后。。。。
+When finish leveling:
 
 ![LevelResult](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000LevelResult.bmp)
 
