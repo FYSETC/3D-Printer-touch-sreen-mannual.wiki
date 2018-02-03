@@ -112,11 +112,13 @@ Shutdown time, when the device is not printing, the user doesn't operate the mac
 * When printing, the print parameters will be saved, then the power off, need support of the shut down module.
 
 2. Power failure detection
+
 When printing, suddenly power off, the device will record the current printing situation.Power on again, when the machine starts, the screen will pop up the following interface, suggesting whether to continue printing from the last power down the site, if you choose to continue printing, The device will revert to the last printed status and continue printing.
 
 ![IfContinue](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000IfContinue.bmp)
 
 3.Idle time off
+
 When the device is idle (not printing, the user does not operate the device) for a certain period of time (can be set), the device will shut down, 20 seconds before the shutdown, will pop up a prompt.
 
 ![Warning](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Warning.bmp)
