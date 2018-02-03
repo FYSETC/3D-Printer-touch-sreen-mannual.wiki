@@ -19,11 +19,11 @@
 
 3. Right area choose the distance of each move and the speed of move, then click the move button on the left to observe whether the movement of the motor is consistent with the on-screen instructions. If the direction is opposite, you need to change the motor's line order so that the direction is correct. In addition, the user presses the limit switch to observe whether the icon of the limit switch on the screen turns red. If there is no change of color, it indicates that the limit switch has no effect. In this case, check whether the limit switch circuit and the limit switch are themselves Damage, check the limit switch is not connected correctly; if discolored, measuring the distance of each move is correct.
 4. When the limit switch is normal, the movement distance is correct and the movement direction is correct, click the Back button to return to the tool page, click each reset button to reset the machine and observe whether the reset is normal.
-5. 点击风扇开关，查看风扇是否可以开启
-6. 如果有BL_TOUCH或其它可控传感器，点击Servo图标，查看是否可控制其动作
-7.点击PID调节图标，进入PID调节界面，这里提供了手动调节PID以及自动PID的功能，刚开始使用本机器，建议使用自动PID调节。
-* 要调节PID，得先设定加热的目标温度。点击正上方那个类似计算器的图标，输入目标温度，建议200~220之间；
-* 点击自动PID调节图标，机器会进入自动调节PID的状态，屏幕上的PID调节按钮会变动，这里需要等待一定的时间，当界面上的PID调节动画停止后，并且PID值已经更新了后，表示已经调节结束，点击保存参数，使当前的PID能应用于本机器。
+5. Click the fan switch to see if the fan can be turned on.
+6. If there is a BL_TOUCH or other controllable sensor, click the Servo icon to see if it can control its movement.
+7.Click the PID adjustment icon, enter the PID adjustment interface, here provides manual adjustment PID and automatic PID function, if just started using the machine, it is recommended to use automatic PID adjustment.
+* To adjust the PID, you must first set the target temperature of heating. Click on the icon just above that similar calculator, enter the target temperature, it is recommended between 200 ~ 220.
+* Click the automatic PID adjustment icon, the machine will automatically adjust the status of the PID, the on-screen PID adjustment button will change, here need to wait for a certain period of time, when the interface PID adjustment animation stopped, and the PID value has been updated, it means the adjustment has been completed, click Save Parameters to make the current PID available to this machine.
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-PID%E8%B0%83%E8%8A%82.bmp)
 
