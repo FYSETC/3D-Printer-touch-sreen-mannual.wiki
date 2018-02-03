@@ -6,16 +6,16 @@
 * When the main board is not normal or the connection is bad, it will not enter the boot screen, and it is always black screen.
 2. After the startup screen finishes, touch the screen to enter the operation interface as shown below：
 
-![Main interface](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/74%E4%B8%BB%E7%95%8C%E9%9D%A2.bmp)
+![Main interface](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Main.bmp)
 
 # Tools
 1. The first time you use this device, you need to check the motor, nozzle, hot bed, fan, limit switch and other components are working, click on the main interface of the tool, enter the tool interface, there are many useful tools to help check the function of the device , Tool interface as shown below：
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5.bmp)
+![Tool](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Tool.bmp)
 
 2. First manually move the machine's nozzle to the print platform (hot bed) in the center, to prevent the movement, the nozzle hit the edge, and then click on the tool interface motor movement button to enter the mobile motor interface.
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-%E7%94%B5%E6%9C%BA%E7%A7%BB%E5%8A%A8.bmp)
+![MotorMove](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Tool-MotolMove.bmp)
 
 3. Right area choose the distance of each move and the speed of move, then click the move button on the left to observe whether the movement of the motor is consistent with the on-screen instructions. If the direction is opposite, you need to change the motor's line order so that the direction is correct. In addition, the user presses the limit switch to observe whether the icon of the limit switch on the screen turns red. If there is no change of color, it indicates that the limit switch has no effect. In this case, check whether the limit switch circuit and the limit switch are themselves Damage, check the limit switch is not connected correctly; if discolored, measuring the distance of each move is correct.
 4. When the limit switch is normal, the movement distance is correct and the movement direction is correct, click the Back button to return to the tool page, click each reset button to reset the machine and observe whether the reset is normal.
