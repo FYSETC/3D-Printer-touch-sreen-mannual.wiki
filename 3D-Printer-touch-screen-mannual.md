@@ -25,7 +25,7 @@
 * To adjust the PID, you must first set the target temperature of heating. Click on the icon just above that similar calculator, enter the target temperature, it is recommended between 200 ~ 220.
 * Click the automatic PID adjustment icon, the machine will automatically adjust the status of the PID, the on-screen PID adjustment button will change, here need to wait for a certain period of time, when the interface PID adjustment animation stopped, and the PID value has been updated, it means the adjustment has been completed, click Save Parameters to make the current PID available to this machine.
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-PID%E8%B0%83%E8%8A%82.bmp)
+![PID%20Adjust](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Tool-PID%20Adjust.bmp)
 
 # Print
 1. Click Back to return to the main screen, click on the SD card to print, enter the SD card file list interface.
@@ -39,14 +39,14 @@
 * If you are currently printing a file, and click this file, this time, the device will give up the file print before, start printing the new file.
 * If you are currently printing a document, you can click the print status button to enter the print interface.
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E6%89%93%E5%8D%B0%E7%95%8C%E9%9D%A2.bmp)
+![PrintInterface](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000PrintInterface.bmp)
 
 3. Print interface can be observed a variety of print information, including the control button on the right, you can stop printing, pause printing, continue printing.
 * When inadvertently touch the stop button, it will not stop printing immediately, it will pop up a dialog box asking if you really want to stop printing. In this case, you can return to the normal printing interface.
 
 4.There is an adjustment button above the print interface, click to enter the adjustment interface, you can adjust the status of printing, which can adjust the current print temperature, fan, print speed, etc..
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E6%89%93%E5%8D%B0%E8%B0%83%E6%95%B4.bmp)
+![Adjust](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000Adjust.bmp)
 
 * We have added some more distinctive features, some of which are the switch function, such as the print adjustment interface after the shutdown function, when it is turned on, the model is printed, it will shut down; behind there are energy-saving mode, when you turn on this Function, it will set the print height, when printing to this height, it will stop heating the hot bed, in order to save energy.
 * The screen supports up to 5 nozzles, according to the actual situation of the machine, the nozzle can be adjusted accordingly.
