@@ -30,7 +30,7 @@
 # Print
 1. Click Back to return to the main screen, click on the SD card to print, enter the SD card file list interface.
 
-![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000SD%E5%8D%A1%E7%95%8C%E9%9D%A2.bmp)
+![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000SD%20interface.bmp)
 
 * When the motherboard is not inserted SD card or SD card is bad, you can not enter this interface.
 * When there is no print file (gcode file) in the SD card, the file list does not display anything.
