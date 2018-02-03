@@ -116,8 +116,8 @@ When printing, suddenly power off, the device will record the current printing s
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/143%E6%98%AF%E5%90%A6%E7%BB%AD%E6%89%93.bmp)
 
-3.闲时关机
-当设备处于空闲状态（没有打印，用户未操作设备）持续一定的时间（可以设置）时，设备会进行关机，在关机前的20秒，会弹出提示。
+3.Idle time off
+When the device is idle (not printing, the user does not operate the device) for a certain period of time (can be set), the device will shut down, 20 seconds before the shutdown, will pop up a prompt.
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%85%B3%E6%9C%BA%E6%8F%90%E7%A4%BA.bmp)
 
