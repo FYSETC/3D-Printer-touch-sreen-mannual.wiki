@@ -4,21 +4,21 @@
 ![Splash screen](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/72.bmp)
 
 * When the main board is not normal or the connection is bad, it will not enter the boot screen, and it is always black screen.
-2. After the opening of the screen, touch the screen and then enter the main interface of the operation, as follows：
+2. After the startup screen finishes, touch the screen to enter the operation interface as shown below：
 
 ![Main interface](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/74%E4%B8%BB%E7%95%8C%E9%9D%A2.bmp)
 
-# 二、工具
-1. 第一次使用本设备，需要检查电机、喷头、热床、风扇、限位开关等部件是否能正常工作，点击主界面上的工具，进入工具界面，这里有很多实用工具，帮忙检查设备的功能，工具界面如下图：
+# Tools
+1. The first time you use this device, you need to check the motor, nozzle, hot bed, fan, limit switch and other components are working, click on the main interface of the tool, enter the tool interface, there are many useful tools to help check the function of the device , Tool interface as shown below：
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5.bmp)
 
-2. 先手动将机器的喷头移到打印平台（热床）的中央，以防在移动时，喷头撞到边上，再点击工具界面上的 电机移动 按钮，进入移动电机界面。
+2. First manually move the machine's nozzle to the print platform (hot bed) in the center, to prevent the movement, the nozzle hit the edge, and then click on the tool interface motor movement button to enter the mobile motor interface.
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-%E7%94%B5%E6%9C%BA%E7%A7%BB%E5%8A%A8.bmp)
 
-3. 右侧点选每次移动的距离以及移动的速度，然后点选左侧的移动按钮，观察电机的移动情况是否与屏幕指示一致，如果方向相反，需要更改电机的线序，以使方向正确；另外，用手按下限位开关，观察屏幕上的限位开关指示图标是否变成红色，如果没有变色，表明限位开关无作用，这时，需要检查限位开关的线路和限位开关本身是否损坏，检查限位开关有没有接正确；如果变色了，测量每次移动的距离是否正确。
-4. 当限位开关正常，移动距离正确且移动方向是正确的时，点击返回按钮，返回工具页，点击各复位按钮，让机器复位，观察是否复位正常。
+3. Right area choose the distance of each move and the speed of move, then click the move button on the left to observe whether the movement of the motor is consistent with the on-screen instructions. If the direction is opposite, you need to change the motor's line order so that the direction is correct. In addition, the user presses the limit switch to observe whether the icon of the limit switch on the screen turns red. If there is no change of color, it indicates that the limit switch has no effect. In this case, check whether the limit switch circuit and the limit switch are themselves Damage, check the limit switch is not connected correctly; if discolored, measuring the distance of each move is correct.
+4. When the limit switch is normal, the movement distance is correct and the movement direction is correct, click the Back button to return to the tool page, click each reset button to reset the machine and observe whether the reset is normal.
 5. 点击风扇开关，查看风扇是否可以开启
 6. 如果有BL_TOUCH或其它可控传感器，点击Servo图标，查看是否可控制其动作
 7.点击PID调节图标，进入PID调节界面，这里提供了手动调节PID以及自动PID的功能，刚开始使用本机器，建议使用自动PID调节。
