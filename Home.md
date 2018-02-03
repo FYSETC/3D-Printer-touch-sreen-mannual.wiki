@@ -1,3 +1,5 @@
+# 3D Printer touch screen mannual
+
 # Splash screen
 1. When the machine is on power and the main board is connected to the screen well,it will enter the boot screen.
 
